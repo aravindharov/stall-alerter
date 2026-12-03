@@ -1,0 +1,81 @@
+{
+  "reference_date": "2026-12-01",
+  "default_threshold_days": 7,
+  "spec_conflict_note": "The planted records have 12/10/8/6/4 inactive days, but the >=7-day rule detects only A, B, and C at the default threshold. User chose rules-win; D and E are negative controls at 7 days. All five are detected at --days=4.",
+  "planted_candidates": [
+    {
+      "candidate_id": "C-001",
+      "candidate_name": "Candidate A",
+      "last_activity_date": "2026-11-19",
+      "inactivity_days": 12,
+      "expected_stalled_at_default": true,
+      "expected_priority_at_default": "High",
+      "expected_action_at_default": "Contact candidate and investigate the delay"
+    },
+    {
+      "candidate_id": "C-002",
+      "candidate_name": "Candidate B",
+      "last_activity_date": "2026-11-21",
+      "inactivity_days": 10,
+      "expected_stalled_at_default": true,
+      "expected_priority_at_default": "High",
+      "expected_action_at_default": "Contact candidate and investigate the delay"
+    },
+    {
+      "candidate_id": "C-003",
+      "candidate_name": "Candidate C",
+      "last_activity_date": "2026-11-23",
+      "inactivity_days": 8,
+      "expected_stalled_at_default": true,
+      "expected_priority_at_default": "Medium",
+      "expected_action_at_default": "Ask recruiter to review candidate progress"
+    },
+    {
+      "candidate_id": "C-004",
+      "candidate_name": "Candidate D",
+      "last_activity_date": "2026-11-25",
+      "inactivity_days": 6,
+      "expected_stalled_at_default": false,
+      "expected_priority_at_default": "Low",
+      "expected_action_at_default": "Continue normal monitoring"
+    },
+    {
+      "candidate_id": "C-005",
+      "candidate_name": "Candidate E",
+      "last_activity_date": "2026-11-27",
+      "inactivity_days": 4,
+      "expected_stalled_at_default": false,
+      "expected_priority_at_default": "Low",
+      "expected_action_at_default": "Continue normal monitoring"
+    }
+  ],
+  "expected_at_default_threshold": {
+    "detected_count": 3,
+    "detected_candidate_ids": ["C-001", "C-002", "C-003"],
+    "priority_by_id": {
+      "C-001": "High",
+      "C-002": "High",
+      "C-003": "Medium"
+    },
+    "action_by_id": {
+      "C-001": "Contact candidate and investigate the delay",
+      "C-002": "Contact candidate and investigate the delay",
+      "C-003": "Ask recruiter to review candidate progress"
+    },
+    "false_positives": 0,
+    "missed_eligible_candidates": 0
+  },
+  "expected_at_four_day_threshold": {
+    "detected_count": 5,
+    "detected_candidate_ids": ["C-001", "C-002", "C-003", "C-004", "C-005"],
+    "priority_by_id": {
+      "C-001": "High",
+      "C-002": "High",
+      "C-003": "Medium",
+      "C-004": "Low",
+      "C-005": "Low"
+    },
+    "false_positives": 0
+  },
+  "excluded_inactive_status_candidates": ["C-006", "C-007", "C-008", "C-009"]
+}

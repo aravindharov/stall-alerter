@@ -1,0 +1,4 @@
+candidate_id,candidate_name,job_role,current_stage,last_activity_date,inactivity_days,recruiter,status,priority,suggested_next_action,human_review_required,threshold_days,reference_date
+C-001,"Candidate A","Data Analyst","Technical Interview",2026-11-19,12,"Priya Nair",Active,High,"Contact candidate and investigate the delay",true,7,2026-12-01
+C-002,"Candidate B","Backend Engineer","Phone Screen",2026-11-21,10,"Rohan Mehta",Active,High,"Contact candidate and investigate the delay",true,7,2026-12-01
+C-003,"Candidate C","Product Designer","Portfolio Review",2026-11-23,8,"Anika Sharma",Active,Medium,"Ask recruiter to review candidate progress",true,7,2026-12-01

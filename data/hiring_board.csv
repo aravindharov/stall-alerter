@@ -1,0 +1,21 @@
+candidate_id,candidate_name,job_role,current_stage,last_activity_date,recruiter,status
+C-001,Candidate A,Data Analyst,Technical Interview,2026-11-19,Priya Nair,Active
+C-002,Candidate B,Backend Engineer,Phone Screen,2026-11-21,Rohan Mehta,Active
+C-003,Candidate C,Product Designer,Portfolio Review,2026-11-23,Anika Sharma,Active
+C-004,Candidate D,QA Engineer,Screening,2026-11-25,Dev Kapoor,Active
+C-005,Candidate E,Support Specialist,Intro Call,2026-11-27,Meera Iyer,Active
+C-006,Candidate F,Operations Lead,Offer,2026-11-18,Priya Nair,Hired
+C-007,Candidate G,Marketing Manager,Screening,2026-11-20,Rohan Mehta,Withdrawn
+C-008,Candidate H,Accountant,Offer,2026-11-24,Anika Sharma,Closed
+C-009,Candidate I,Frontend Engineer,Assessment,2026-11-22,Dev Kapoor,Rejected
+C-010,Candidate J,DevOps Engineer,Interview,2026-11-28,Meera Iyer,Active
+C-011,Candidate K,UX Researcher,Screening,2026-11-29,Priya Nair,Active
+C-012,Candidate L,Sales Executive,Intro Call,2026-11-30,Rohan Mehta,Active
+C-013,Candidate M,Data Engineer,Technical Test,2026-12-01,Anika Sharma,Active
+C-014,Candidate N,HR Generalist,Screening,2026-11-28,Dev Kapoor,Active
+C-015,Candidate O,iOS Developer,Interview,2026-11-29,Meera Iyer,Active
+C-016,Candidate P,Security Analyst,Assessment,2026-11-28,Priya Nair,Active
+C-017,Candidate Q,Content Strategist,Intro Call,2026-11-29,Rohan Mehta,Active
+C-018,Candidate R,Financial Analyst,Screening,2026-11-30,Anika Sharma,Active
+C-019,Candidate S,Platform Engineer,Technical Test,2026-11-28,Dev Kapoor,Active
+C-020,Candidate T,Customer Success,Interview,2026-11-29,Meera Iyer,Active
